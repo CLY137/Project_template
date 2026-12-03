@@ -5,7 +5,7 @@
 
 ## Project Structure & Module Organization
 
-This repository is a starting point for chiral spin chain physics research in Python.
+
 
 - `Note/` holds local research notes.
 - `paper/` holds the major references for this project and is excluded from Git.
